@@ -1,26 +1,25 @@
-# Shatha Alharbi
+## Who am I?
+```python
+class WhoAmI:
+    user = 'Shatha Alharbi'
+    major = 'Computer Engineering'
 
-Computer Engineering student focused on embedded systems and applied AI. I’m interested in building practical systems that connect software, electronics, and hardware.
+    interests = [
+        'Embedded Systems',
+        'Artificial Intelligence',
+        'Hardware & Electronics',
+        'UAVs & Autonomous Systems',
+        'PCB Design'
+    ]
 
-## Featured projects
+    def ambitions():
+        BuildRealWorldSystems()
+        ExploreAIonEdgeDevices()
+        DesignHardware()
+        BuildAutonomousSystems()
+```
 
-- [MachineSense Digital Twin](https://github.com/ShathaKhAlharbi/machinesense-digital-twin) — Predictive-maintenance prototype with a FastAPI service, Random Forest inference, and an interactive dashboard. It uses simulated machine data.
-- [ATmega328P Embedded C](https://github.com/ShathaKhAlharbi/ATmega328P) — Progressive microcontroller exercises covering GPIO, LCD, ADC, timers, interrupts, and a temperature-control example.
-- [Sales Forecasting with PyTorch LSTM](https://github.com/ShathaKhAlharbi/Sales-Forecasting-Using-LSTM) — Time-series notebook evaluating daily store-sales predictions and generating a 30-day forecast.
-
-## Technical areas
-
-- **Embedded:** Embedded C, AVR, ATmega328P, Proteus
-- **AI and data:** PyTorch, scikit-learn, time-series forecasting
-- **Software:** Python, FastAPI, Docker, SQL
-- **Exploring:** Robotics, autonomous systems, and AI on edge devices
-
-## Currently learning
-
-I’m building deeper skills in computer engineering, embedded development, and applied machine learning through coursework and hands-on projects.
-
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/shatha-khalid-alharbi/)
-- [X](https://x.com/coeshatha)
-
+## Recent projects
+- [8086-From-Scratch](https://github.com/ShathaKhAlharbi/8086-From-Scratch) — Intel 8086 microprocessor hardware implementation using discrete TTL logic, EEPROM interfacing, assembly programming, and bus signal analysis.
+- [Analog-Signal-Amplifier](https://github.com/ShathaKhAlharbi/Analog-Signal-Amplifier) — Design and hardware implementation of a 10V regulated power supply and BJT common-emitter amplifier, including SPICE simulations and Python-based circuit analysis.
+- [MachineSense Digital Twin](https://github.com/ShathaKhAlharbi/machinesense-digital-twin) — Educational predictive-maintenance prototype with a FastAPI dashboard, Random Forest inference, simulated telemetry, and optional local Ollama recommendations.
